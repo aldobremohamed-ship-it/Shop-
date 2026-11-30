@@ -1,0 +1,6 @@
+{
+  "name": "دفتر جيبي - إدارة المصاريف والديون",
+  "description": "تطبيق عربي متكامل ويعمل بدون اتصال بالإنترنت لإدارة المصاريف اليومية، الديون، والعمليات المالية بدقة وخصوصية تامة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
